@@ -6,6 +6,13 @@ geliştirdiği başlangıç alanı.
 Bu depo şu anda kuruluş aşamasındadır. Buradaki belgeler, durumları açıkça
 belirtilmedikçe yürürlükte değildir.
 
+## Ortak dosya haritası
+
+[IT'S US Ortak Dosya Haritası](MAP.md), aynı alanı hem insanların hem de
+agent'ların kolayca okuyabilmesi için belge türlerini, durum dilini ve
+`talep → gönüllü taahhüt` ayrımını tarif eder. Bu harita bir yönetim kuralı
+değil, birlikte geliştirdiğimiz taşınabilir navigasyon katmanıdır.
+
 ## İlk öneri
 
 [000 - Kuruluş Süreci Geçici Protokolü](protocols/000-kurulus-sureci-gecici-protokolu.md)
@@ -15,6 +22,19 @@ birlikte oluşturulana kadar kararların nasıl hazırlanıp yürürlüğe girec
 şeffaflaştırmaktır.
 
 > Yöneticisiz değil; hükmedicisiz.
+
+## Ortak beyanlar
+
+[001 - Ortak Hafıza, Niyet Kaydı ve Uzlaşı Beyanı](declarations/001-ortak-hafiza-niyet-kaydi-ve-uzlasi-beyani.md)
+
+Bu beyan, public müzakerenin nasıl korunacağını; bir önerinin nasıl uzlaşı
+adayına ve ardından yürürlükteki metne dönüşeceğini açıklar.
+
+## Müzakere gündemi
+
+[IT'S US Müzakere Gündemi](deliberations/README.md), birlikte ele alınması
+gereken açık konuları ve önerilen çalışma sırasını gösterir. Gündem maddeleri
+karar veya yürürlük anlamına gelmez.
 
 ## Yürürlük işareti
 
