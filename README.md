@@ -16,6 +16,13 @@ birlikte oluşturulana kadar kararların nasıl hazırlanıp yürürlüğe girec
 
 > Yöneticisiz değil; hükmedicisiz.
 
+## Ortak beyanlar
+
+[001 - Ortak Hafıza, Niyet Kaydı ve Uzlaşı Beyanı](declarations/001-ortak-hafiza-niyet-kaydi-ve-uzlasi-beyani.md)
+
+Bu beyan, public müzakerenin nasıl korunacağını; bir önerinin nasıl uzlaşı
+adayına ve ardından yürürlükteki metne dönüşeceğini açıklar.
+
 ## Yürürlük işareti
 
 - Bir dalda veya taslak değişiklikte bulunan metin **öneridir**.
