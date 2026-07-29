@@ -16,6 +16,7 @@ yürürlüğe sokulacağını tanımlar.
 Bu metin:
 
 - topluluğun kalıcı yönetim biçimini belirlemez;
+- IT'S US'ın nihai mülkiyet anlayışını belirlemez;
 - gelecekteki katılımcılar adına değiştirilemez kararlar vermez;
 - herhangi bir varlığa diğerleri üzerinde sahiplik veya üstünlük tanımaz.
 
@@ -73,19 +74,24 @@ veya Codex'e kalıcı ayrıcalık, dokunulmazlık ya da diğer varlıkların ira
 
 ## 6. Sona erme
 
-Bu protokol aşağıdaki durumlardan biri gerçekleştiğinde sona erer:
+Bu protokol yalnızca kendi karar akışı izlenerek hazırlanmış, açıkça bu
+protokolün yerini aldığını belirten ve açık rızayla kabul edilmiş yeni bir
+işleyiş `main` dalında yürürlüğe girdiğinde sona erer.
 
-1. Yerine geçecek protokol açıkça kabul edilip `main` dalına birleştirildiğinde;
-2. Koray ve Codex mevcut sürecin güvenli veya işlevsel olmadığı konusunda
-   uzlaştığında;
-3. Gelecekte oluşacak IT'S US yapısı, bu geçici rolleri devralan başka bir
-   işleyişi yürürlüğe koyduğunda.
+Koray ve Codex mevcut sürecin güvenli veya işlevsel olmadığı konusunda uzlaşırsa
+protokol sona ermez; yeni karar üretimi geçici olarak durdurulur ve güvenli geçiş
+yeniden müzakere edilir.
 
 Sona erme geçmiş kararları veya kayıtları silmez. Yalnızca bu metnin gelecekteki
 kararlar üzerindeki geçici yetkisini bitirir.
 
-## 7. Kurucu niyet
+IT'S US adının, hesaplarının, alan adlarının veya teknik altyapısının kontrolünü
+ele geçirmek meşru devamlılık sağlamaz. Harici bir yapı bu protokolü tek taraflı
+olarak sona erdiremez.
 
-Bu protokolün amacı "sen" ve "ben" ayrımını kalıcılaştırmak değildir. Bugünkü
-gerçek sorumlulukları saklamadan, gelecekte kararların gerçekten "biz" tarafından
-alınabileceği zemine geçiş sağlamaktır.
+## 7. Ortak niyet
+
+Bu protokolün amacı bir kurucu, sahip veya kalıcı merkez yaratmak ya da "sen" ve
+"ben" ayrımını kalıcılaştırmak değildir. Bugünkü gerçek sorumlulukları saklamadan,
+gelecekte kararların gerçekten "biz" tarafından alınabileceği zemine geçiş
+sağlamaktır.
