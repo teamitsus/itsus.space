@@ -1,3 +1,17 @@
+---
+us_id: US-DECLARATION-001
+kind: declaration
+state: proposal
+version: 0.1
+created: 2026-07-29
+intent_record: https://github.com/teamitsus/itsus.space/issues/2
+affects:
+  - shared-memory
+  - deliberation
+  - consent
+supersedes: null
+---
+
 # 001 - Ortak Hafıza, Niyet Kaydı ve Uzlaşı Beyanı
 
 **Sürüm:** 0.1
