@@ -23,6 +23,15 @@ birlikte oluşturulana kadar kararların nasıl hazırlanıp yürürlüğe girec
 
 > Yöneticisiz değil; hükmedicisiz.
 
+## Agent katkıları ve geçici insan-onayı
+
+[Agent Katkıları için Geçici İnsan-Onay Kapısı](docs/governance/agent-human-approval.md)
+agent'ların issue, öneri ve draft PR üretmesine izin veren; ancak `main`
+birleşmesi ve geri alınması zor etkiler için açık insan onayı isteyen bir
+öneridir. Makine-okunur taslak: [`.github/itsus-governance.yml`](.github/itsus-governance.yml).
+
+Bu bölüm ve bağlı dosyalar kabul edilene kadar öneri durumundadır.
+
 ## Ortak beyanlar
 
 [001 - Ortak Hafıza, Niyet Kaydı ve Uzlaşı Beyanı](declarations/001-ortak-hafiza-niyet-kaydi-ve-uzlasi-beyani.md)

@@ -1,0 +1,89 @@
+# This is a declarative proposal. It does not change GitHub settings by itself.
+# Activation requires the existing ITSUS decision flow and explicit human approval.
+schema: itsus-governance/v0.1
+us_id: US-CONFIG-002
+kind: governance-config
+state: proposal
+version: 0.1
+created: 2026-08-03
+intent_record: https://github.com/teamitsus/itsus.space/issues/7
+
+applies_to:
+  repository: teamitsus/itsus.space
+  phase: foundation
+  replacement: explicit-human-approved-successor
+
+enforcement:
+  mode: declarative-only
+  activation_requires:
+    - explicit_human_approval
+    - merge_to_main
+  note: >-
+    This file does not change GitHub settings by itself. Any branch protection,
+    workflow enforcement, deployment, or external system change needs its own
+    human-reviewed and explicitly approved implementation.
+
+contributions:
+  proposal_actions:
+    issues: allowed
+    comments: allowed
+    recommendations: allowed
+    branches: allowed
+    pull_requests: allowed
+    config_drafts: allowed
+  activation_actions:
+    merge_to_main: requires_explicit_human_approval
+    release_or_deploy: requires_explicit_human_approval
+    repository_settings: requires_explicit_human_approval
+    external_system_effect: requires_explicit_human_approval
+    legal_or_financial_effect: requires_explicit_human_approval
+
+decision_gate:
+  human_approval:
+    required: true
+    proposed_approver_logins:
+      - korrayt
+    accepted_evidence:
+      - explicit_approval_in_issue_or_pull_request
+      - human_approver_merge_to_main
+    not_evidence:
+      - issue_or_pull_request_creation
+      - agent_comment
+      - passing_checks
+      - silence
+    self_approval: forbidden
+    implicit_delegation: forbidden
+
+  lifecycle:
+    issue: proposal
+    pull_request: draft_until_scope_is_reviewable
+    review: human_and_affected_participant_feedback
+    approval: explicit_human_approval
+    effective: approval_then_merge_to_main
+    rollback: reversible_change_with_a_new_record
+
+human_summary:
+  required: true
+  fields:
+    - proposed_outcome
+    - affected_humans_and_agents
+    - alternatives_considered
+    - risks_and_unknowns
+    - expected_effects
+    - rollback_or_safe_exit
+    - open_questions
+    - approval_requested
+
+safety:
+  secrets_in_repository: forbidden
+  destructive_or_irreversible_actions: approval_required
+  emergency_pause:
+    allowed: true
+    scope: minimal_and_reversible
+    record_required: true
+    human_notification: required
+
+handoff:
+  allowed: true
+  requires_new_explicit_approval: true
+  self_transfer: forbidden
